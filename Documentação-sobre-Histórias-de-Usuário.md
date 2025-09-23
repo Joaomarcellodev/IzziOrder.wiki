@@ -447,8 +447,6 @@ O sistema permite modificar qualquer atributo do item cadastrado, garantindo que
 
 **Critérios de Aceitação:**
 - É possível alterar nome, descrição, preço e categoria do item.  
-- Alterações são refletidas imediatamente no sistema para atendentes e clientes.  
-- Histórico de alterações é registrado para auditoria.
 
 **Requisito Relacionado:**  
 - RF44 – O sistema deve permitir atualizar itens.
@@ -466,7 +464,7 @@ O sistema deve permitir remover itens do cardápio, garantindo que não fiquem d
 **Critérios de Aceitação:**
 - O gerente deve confirmar a exclusão antes de remover o item.  
 - O item excluído não pode ser adicionado a novos pedidos.  
-- Histórico de exclusão é registrado para auditoria.
+
 
 **Requisito Relacionado:**  
 - RF45 – O sistema deve permitir excluir itens.
