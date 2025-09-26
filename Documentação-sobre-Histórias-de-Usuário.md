@@ -42,42 +42,6 @@ O atendente poderá definir quantas cópias devem ser impressas para cada pedido
 
 ---
 
-#### HU03 – Registrar todos os pedidos digitalmente
-**Como** Atendente  
-**Quero** registrar todos os pedidos digitalmente  
-**Para que** substituir o papel e evitar erros de anotação.
-
-**Descrição:**  
-O sistema oferece uma interface para registrar pedidos, armazenando todas as informações digitalmente, incluindo itens, adicionais e observações.
-
-**Critérios de Aceitação:**
-- Todos os pedidos são salvos digitalmente no sistema.  
-- É possível consultar pedidos anteriores sem necessidade de papel.  
-- Os dados do pedido ficam disponíveis para impressão e histórico de vendas.
-
-**Requisito Relacionado:**  
-- RF04 – O sistema deve registrar pedidos digitalmente.
-
----
-
-#### HU04 – Registrar pedidos feitos no balcão
-**Como** Atendente  
-**Quero** registrar pedidos feitos no balcão  
-**Para que** atender clientes que pedem diretamente no local.
-
-**Descrição:**  
-O sistema deve permitir o registro rápido de pedidos do balcão, incluindo itens adicionais e forma de pagamento.
-
-**Critérios de Aceitação:**
-- O atendente consegue iniciar pedidos do balcão rapidamente.  
-- O sistema associa automaticamente o tipo de pedido “balcão”.  
-- Pedidos do balcão são incluídos na listagem de pedidos ativos para a cozinha.
-
-**Requisito Relacionado:**  
-- RF05 – O sistema deve permitir registrar pedidos do tipo balcão.
-
----
-
 #### HU05 – Registrar pedidos para retirada no local
 **Como** Atendente  
 **Quero** registrar pedidos para retirada no local  
