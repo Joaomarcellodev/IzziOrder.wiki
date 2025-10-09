@@ -1,4 +1,9 @@
-# Sistema de Pedidos - Documentação de Histórias de Usuário e Requisitos
+# Histórias de Usuário
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/14c39c0c-e29a-496a-aade-8c45bd1491f0" alt="Logo IzziOrder" width="500"/>
+</p>
+
 
 ## 2.1 Histórias de Usuário (HU) - Com Requisitos (RF e RNF)
 
